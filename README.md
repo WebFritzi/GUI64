@@ -29,7 +29,7 @@ The current time is displayed either if the host is an Ultimate (with Command In
 Ultimate users [_1541 Ultimate II(+L)_, _Ultimate 64(EI/II)_, and _C64 Ultimate_, each with the **Ultimate's Command Interface enabled**] can browse content on SD-card or USB devices attached to their Ultimates and mount images right in GUI64. Moreover, they benefit from automatic saving of their settings (colors, desktop pattern, icon positions, device numbers) in the Ultimate's `Flash` folder, along with an accurate time display.
 
 ## Binaries
-There are currently two options: the first is a cartridge (`crt`) image which is recommended. This allows you to enjoy GUI64 right after switching on your computer. The second option is a disk (`d64`) image. Mount it and load GUI64 with `LOAD"*",8,1`.
+Since version 2.3, GUI64 only comes as a cartridge image (crt). This allows you to enjoy GUI64 right after switching on your computer.
 
 ## Code
 GUI64 was developed in 6502 assembly code (ACME syntax) with the [VS64](https://marketplace.visualstudio.com/items?itemName=rosc.vs64) extension in Visual Studio Code.
