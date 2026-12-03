@@ -26,7 +26,7 @@ The built-in fastloader is a variant of Krill's loader. It loads 150 blocks-size
 The current time is displayed either if the host is an Ultimate (with Command Interface enabled) or if there is a working [WiC64](https://www.wic64.net/web/) attached to the user port. Otherwise, the clock is set to "00:00".
 
 ## Ultimate Users
-Ultimate users (_1541 Ultimate II(+L)_, _Ultimate 64(EI/II)_, and _C64 Ultimate_, each with the **Ultimate's Command Interface enabled**] can browse content on SD-card or USB devices attached to their Ultimates and mount images right in GUI64. Moreover, they benefit from automatic saving of their settings (colors, desktop pattern, icon positions, device numbers) in the Ultimate's `Flash` folder, along with an accurate time display.
+Ultimate users [_1541 Ultimate II(+L)_, _Ultimate 64(EI/II)_, and _C64 Ultimate_, each with the **Ultimate's Command Interface enabled**] can browse content on SD-card or USB devices attached to their Ultimates and mount images right in GUI64. Moreover, they benefit from automatic saving of their settings (colors, desktop pattern, icon positions, device numbers) in the Ultimate's `Flash` folder, along with an accurate time display.
 
 ## Binaries
 There are currently two options: the first is a cartridge (`crt`) image which is recommended. This allows you to enjoy GUI64 right after switching on your computer. The second option is a disk (`d64`) image. Mount it and load GUI64 with `LOAD"*",8,1`.
