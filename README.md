@@ -17,7 +17,7 @@ Mouse in Port #1 (mouse wheel support with adapter Micromys)<br>
 Joystick in Port #2 (right click with Commodore key + fire)
 
 ## Apps
-Since GUI64 v2.1, it is possible for programmers to develop apps for GUI64. An app is a `PRG` binary named "<appname>.gui". To build an app, programmers should include the file `gui64.inc.asm` in their code. This file, along with demo apps and an API reference document, can be found in the [Apps](https://github.com/WebFritzi/GUI64/tree/main/Apps) folder. For more apps, check out [Guido Bonerz' GitHub page](https://github.com/guidobonerz/gui64_apps).
+Since GUI64 2.1, it is possible for programmers to develop apps for GUI64. An app is a `PRG` binary named "<appname>.gui". To build an app, programmers should include the file `gui64.inc.asm` in their code. This file, along with demo apps and an API reference document, can be found in the [Apps](https://github.com/WebFritzi/GUI64/tree/main/Apps) folder. For more apps, check out [Guido Bonerz' GitHub page](https://github.com/guidobonerz/gui64_apps).
 
 ## Fastloader
 The built-in fastloader is a variant of Krill's loader. It loads 150 blocks-sized files in under 15 seconds and is used for loading and running programs and games through GUI64, for loading apps, and copying files. Note that fast loading is suppressed if a non-Commodore device, such as an SD2IEC, is attached to the serial port or if the Ultimate's SoftIEC is active. In this case, the usual kernal routines are used for loading. This fallback mode is JiffyDOS-compatible.
