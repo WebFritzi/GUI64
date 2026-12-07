@@ -1,12 +1,12 @@
 ![alt text](https://github.com/WebFritzi/GUI64/blob/main/GUI64ex.png)
 
-# GUI64 2.3
+# GUI64 2.4
 GUI64 is a graphical user interface (GUI) for the Commodore 64, ready to use immediately after startup. It comes in two designs: one is Windows-like, the other Mac-like. With GUI64 you can do the following:
 * run programs and games with a simple double click and see the loading progress. A fastloader is installed.
 * manage files by cutting, copying, pasting, deleting, and renaming them
 * format and rename disks
 * view files in text and hex mode
-* SD2IEC: all of the above + browse folders and create disk images and folders
+* SD2IEC: all of the above + browse partitions, folders, and create disk images and folders
 * Ultimate: browse Ultimate content and mount images
 * Load and execute GUI64 apps
 
@@ -35,13 +35,17 @@ Since version 2.3, GUI64 only comes as a cartridge image (crt). This allows you 
 GUI64 was developed in 6502 assembly code (ACME syntax) with the [VS64](https://marketplace.visualstudio.com/items?itemName=rosc.vs64) extension in Visual Studio Code.
 
 ## Possible features in future versions
-* Copy files between SD2IEC directories and images; maybe even copy files between disks in the same drive via disk swap will be possible as well
 * Selection of multiple files in file browser
 
 ## Thank You
 A huge THANK YOU to all the users on https://www.Forum64.de who have supported me in bringing this project to life. I'm truly grateful for their help. I would also like to thank [rh70](https://www.forum64.de/wcf/index.php?user/20464-rh70/) from Forum64 for providing the code that grabs the time from the WIC64. Credits go to Gunnar Ruthenberg aka Krill, who developed Krill's loader and made it available to the public.
 
 ## Update Log (since v1.97)
+### Version 2.4
+* Ultimate: Icon positions and device numbers are saved upon changing them
+* Partition support for SD2IEC and the Ultimate's SoftIEC
+* Copying: extended fast loading
+* Moved several routines into cartridge ROM
 ### Version 2.3
 * Fastloader added (a variant of Krill's loader)
 * Bug fixes
