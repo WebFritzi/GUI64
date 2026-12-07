@@ -1,1 +1,1 @@
-The Weather app requires a network module to access the internet. Currently supported are the WiC64 and Ultimate devices (firmware version at least 3.15 for Ultimate 64 or 1.2.1 for C64 Ultimate required).
+The Flight Radar app requires a network module to access the internet. Currently supported are the WiC64 and Ultimate devices (firmware version at least 3.15 for Ultimate 64 or 1.2.1 for C64 Ultimate required).
