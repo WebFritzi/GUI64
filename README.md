@@ -44,7 +44,7 @@ A huge THANK YOU to all the users on https://www.Forum64.de who have supported m
 ### Version 2.4
 * Ultimate: Icon positions and device numbers are saved upon changing them
 * SD2IEC/SoftIEC (Ultimate): Partition support
-* SD2IEC/SoftIEC (Ultimate): Copy files from and to arbitrary locations
+* SD2IEC/SoftIEC (Ultimate): Copy files from and to arbitrary locations on the same device
 * Copying: extended fast loading
 * Moved several routines into cartridge ROM
 ### Version 2.3
